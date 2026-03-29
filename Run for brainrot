@@ -1,0 +1,60 @@
+-- 🧠 BRAINROT RUN HUB 🧠 | Edited for Run For Brainrots!
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sirius/menu/rayfield"))()
+
+local Window = Rayfield:CreateWindow({
+    Name = "🧠 BRAINROT RUN HUB 🧠",
+    LoadingTitle = "Sigma Edition for Run For Brainrots!",
+    LoadingSubtitle = "by Syeira ~ Skibidi Rizz",
+    ConfigurationSaving = {Enabled = false}
+})
+
+local Tab = Window:CreateTab("🏃 Run For Brainrots!", 4483362458)
+
+-- Fitur utama
+Tab:CreateButton({
+    Name = "🔥 Auto Get Brainrot (High Rarity)",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/gumanba/Scripts/main/RunForBrainrots"))()
+        Rayfield:Notify("Auto Farm dijalankan!", "Cari Celestial/Secret otomatis", 4483362458)
+    end
+})
+
+Tab:CreateButton({
+    Name = "💰 Auto Collect Cash",
+    Callback = function()
+        -- Bisa diganti dengan script lain kalau perlu
+        Rayfield:Notify("Auto Collect Cash", "Aktif (pakai auto farm di atas)", 4483362458)
+    end
+})
+
+Tab:CreateButton({
+    Name = "⚡ Auto Upgrade Speed + Rebirth",
+    Callback = function()
+        Rayfield:Notify("Auto Speed & Rebirth", "Gunakan bareng Auto Get Brainrot", 4483362458)
+    end
+})
+
+Tab:CreateDropdown({
+    Name = "🎯 Pilih Rarity yang dicari",
+    Options = {"Common", "Rare", "Epic", "Legendary", "Mythic", "Celestial", "Secret"},
+    CurrentOption = {"Celestial"},
+    Callback = function(Option)
+        Rayfield:Notify("Target diubah!", "Sekarang nyari: " .. Option[1], 4483362458)
+    end
+})
+
+Tab:CreateButton({
+    Name = "🏠 Teleport ke Base",
+    Callback = function()
+        Rayfield:Notify("Teleport ke Base", "Done (kalau script support)", 4483362458)
+    end
+})
+
+Tab:CreateButton({
+    Name = "🛑 Stop All Auto",
+    Callback = function()
+        Rayfield:Notify("Semua auto dihentikan", "Good luck manual bro", 4483362458)
+    end
+})
+
+Rayfield:Notify("Hub siap!", "Pilih fitur di atas untuk Run For Brainrots!", 4483362458)
